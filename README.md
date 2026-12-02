@@ -8,6 +8,12 @@ ELMO Hoops Wix website. Sponsor information, the current season, sponsor
 visibility, sponsorship levels, and carousel rotation times are
 maintained in Google Sheets.
 
+## Website Maintenance Guide
+
+For routine website maintenance, annual season rollover, and manager handoff,
+start with the [Website Maintenance Guide](https://github.com/elmohoops/.github/blob/main/docs/WEBSITE_MAINTENANCE.md).
+This README provides Sponsors-specific technical details.
+
 ## Live Sites
 
 Main website:
@@ -53,7 +59,7 @@ Repositories include:
 
 -   `schedule` - Game and event schedule
 -   `rosters` - Team rosters and coaching staffs
--   `board` - Booster Board directory
+-   `boosters` - Booster Board directory
 -   `sponsors` - Sponsor carousel
 
 Each application is hosted using GitHub Pages.
@@ -551,6 +557,8 @@ granted appropriate access to the `elmohoops` organization.
 
 Do not share a common GitHub username/password between website managers.
 
+Review the [Website Maintenance Guide](https://github.com/elmohoops/.github/blob/main/docs/WEBSITE_MAINTENANCE.md) during handoff.
+
 The outgoing Website Manager should ensure that the incoming Website
 Manager has access to:
 
@@ -589,11 +597,11 @@ Roster and coaching information is maintained in Google Sheets.
 
 Repository:
 
-https://github.com/elmohoops/board
+https://github.com/elmohoops/boosters
 
 GitHub Pages:
 
-https://elmohoops.github.io/board/
+https://elmohoops.github.io/boosters/
 
 Booster Board information is maintained in Google Sheets.
 
